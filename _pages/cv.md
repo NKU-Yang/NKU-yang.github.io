@@ -38,7 +38,7 @@ redirect_from:
    **S. Li**, Z. Zhang, W. Chen, Y. Luo, M. Hong, C. Ding. *International Conference on Machine Learning (ICML 2026)*, accepted.
 
 5. **CUDABeaver: Benchmarking LLM-Based Automated CUDA Debugging**
-   **S. Li**\*, H. Chen\*, M. Fazzini, C. Ding. *arXiv:2605.08455*, 2026.
+   **S. Li**\*, H. Chen\*, M. Fazzini, C. Ding. *The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)*, accepted.
 
 6. **CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs**
    **S. Li**, Z. Zhang, G. Sun, Y. Luo, W. Chen, Y. Wang, M. Hong, C. Ding. *arXiv:2605.08467*, 2026.

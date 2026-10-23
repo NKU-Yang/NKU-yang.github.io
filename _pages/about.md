@@ -45,7 +45,7 @@ Recently, I have been working on **LLM training/inference optimization on GPUs**
 
 - [**CUDABeaver: Benchmarking LLM-Based Automated CUDA Debugging**](https://arxiv.org/abs/2605.08455) [[Code](https://github.com/HaoyangChen23/CUDABeaver)]
   **Shiyang Li**\*, Haoyang Chen\*, Mattia Fazzini, Caiwen Ding.
-  *arXiv preprint arXiv:2605.08455.* May 2026.
+  *Accepted to The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026).* 2026.
 
 - [**CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs**](https://arxiv.org/abs/2605.08467)
   **Shiyang Li**, Zijian Zhang, Guangyan Sun, Yuebo Luo, Winson Chen, Yanzhi Wang, Mingyi Hong, Caiwen Ding.
