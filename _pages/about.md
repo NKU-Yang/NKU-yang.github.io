@@ -27,6 +27,10 @@ Recently, I have been working on **LLM training/inference optimization on GPUs**
 
 ## Publications
 
+- [**CUDAMender: Automated Agentic Performance-Aware CUDA Program Repair**](https://caiwending.github.io/assets/pdf/CUDAMender.pdf) [[Code](https://github.com/UMN-APEX-Lab/CUDAMender)]
+  **Shiyang Li**, Jingheng Gao, Muyun Sun, Mattia Fazzini, Caiwen Ding.
+  *Accepted to the 49th IEEE/ACM International Conference on Software Engineering (ICSE 2027).* 2027.
+
 - [**PagePilot: Synergizing Heterogeneous Backend Devices with Reusability-Aware Page Offloading**](/files/pagepilot.pdf) [[Code](https://github.com/NKU-EmbeddedSystem/pagepilot)] [[DOI](https://doi.org/10.1145/3845616)]
   Xingze Liu, Jialin Dong, Xinyu Liu, Lizhi Wang, **Shiyang Li**, Haoran Li, Xiaoli Gong, Jin Zhang, Pen-Chung Yew.
   *ACM Transactions on Architecture and Code Optimization (TACO).* 2026.

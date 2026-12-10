@@ -25,40 +25,43 @@ redirect_from:
 
 ## Publications
 
-1. **PagePilot: Synergizing Heterogeneous Backend Devices with Reusability-Aware Page Offloading**
+1. **CUDAMender: Automated Agentic Performance-Aware CUDA Program Repair**
+   **S. Li**, J. Gao, M. Sun, M. Fazzini, C. Ding. *IEEE/ACM International Conference on Software Engineering (ICSE 2027)*, accepted.
+
+2. **PagePilot: Synergizing Heterogeneous Backend Devices with Reusability-Aware Page Offloading**
    X. Liu, J. Dong, X. Liu, L. Wang, **S. Li**, H. Li, X. Gong, J. Zhang, P.-C. Yew. *ACM Transactions on Architecture and Code Optimization (TACO)*, 2026.
 
-2. **SparseDitto: An Agentic Sparse Compilation Framework through Architecture-Aware Synthesis on GPUs**
+3. **SparseDitto: An Agentic Sparse Compilation Framework through Architecture-Aware Synthesis on GPUs**
    **S. Li**, G. Sun, J. Tang, Y. Wang, M. Hong, C. Ding. *arXiv:2608.05033*, 2026.
 
-3. **GSR-GNN: Training Acceleration and Memory-Saving Framework of Deep GNNs on Circuit Graph**
+4. **GSR-GNN: Training Acceleration and Memory-Saving Framework of Deep GNNs on Circuit Graph**
    Y. Luo, **S. Li**, Y. Feng, V. Kancharla, S. Huang, C. Ding. *DAC '26*, 2026.
 
-4. **StitchCUDA: An Automated Multi-Agents End-to-End GPU Programming Framework with Rubric-based Agentic Reinforcement Learning**
+5. **StitchCUDA: An Automated Multi-Agents End-to-End GPU Programming Framework with Rubric-based Agentic Reinforcement Learning**
    **S. Li**, Z. Zhang, W. Chen, Y. Luo, M. Hong, C. Ding. *International Conference on Machine Learning (ICML 2026)*, accepted.
 
-5. **CUDABeaver: Benchmarking LLM-Based Automated CUDA Debugging**
+6. **CUDABeaver: Benchmarking LLM-Based Automated CUDA Debugging**
    **S. Li**\*, H. Chen\*, M. Fazzini, C. Ding. *The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)*, accepted.
 
-6. **CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs**
+7. **CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs**
    **S. Li**, Z. Zhang, G. Sun, Y. Luo, W. Chen, Y. Wang, M. Hong, C. Ding. *arXiv:2605.08467*, 2026.
 
-7. **FPTC: A Fast Parallel Transform-based Codec for Efficient Asymmetric Signal Compression**
+8. **FPTC: A Fast Parallel Transform-based Codec for Efficient Asymmetric Signal Compression**
    B. Mechels, R. Billmeyer, A. Chen, **S. Li**, C. Ding. *arXiv:2605.01086*, 2026.
 
-8. **XuanJia: A Comprehensive Virtualization-Based Code Obfuscator for Binary Protection**
+9. **XuanJia: A Comprehensive Virtualization-Based Code Obfuscator for Binary Protection**
    X. Zou, X. Gong, J. Zhang, **S. Li**, P.-C. Yew. *arXiv:2601.10261*, 2026.
 
-9. **CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization**
+10. **CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization**
    Z. Zhang, R. Wang, **S. Li**, Y. Luo, M. Hong, C. Ding. *arXiv:2511.01884*, 2025.
 
-10. **DR-CircuitGNN: Training Acceleration of Heterogeneous Circuit Graph Neural Network on GPUs**
+11. **DR-CircuitGNN: Training Acceleration of Heterogeneous Circuit Graph Neural Network on GPUs**
    Y. Luo, **S. Li**, J. Tao, K. G. Thorat, X. Xie, H. Peng, N. Xu, C. Ding, S. Huang. *ICS '25*, 2025.
 
-11. **Liberator: A Data Reuse Framework for Out-of-Memory Graph Computing on GPUs**
+12. **Liberator: A Data Reuse Framework for Out-of-Memory Graph Computing on GPUs**
     **S. Li**, R. Tang, J. Zhu, Z. Zhao, X. Gong, W. Wang, J. Zhang, P.-C. Yew. *IEEE TPDS* 34.6 (2023): 1954-1967.
 
-12. **OneGraph: A Cross-Architecture Framework for Large-Scale Graph Computing on GPUs Based on oneAPI**
+13. **OneGraph: A Cross-Architecture Framework for Large-Scale Graph Computing on GPUs Based on oneAPI**
     **S. Li**, J. Zhu, J. Han, Y. Peng, Z. Wang, X. Gong, G. Wang, J. Zhang, X. Wang. *CCF-THPC* 6.2 (2024): 179-191.
 
 ## Work Experience
