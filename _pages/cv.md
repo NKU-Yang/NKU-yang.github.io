@@ -21,7 +21,7 @@ redirect_from:
 * High-efficiency CUDA kernel design
 * CPU-GPU heterogeneous computing
 * LLM training/inference optimization
-* Agentic MLSys and agentic EDA frameworks
+* Agentic MLSys
 
 ## Publications
 
@@ -44,10 +44,10 @@ redirect_from:
    **S. Li**\*, H. Chen\*, M. Fazzini, C. Ding. *The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)*, accepted.
 
 7. **CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs**
-   **S. Li**, Z. Zhang, G. Sun, Y. Luo, W. Chen, Y. Wang, M. Hong, C. Ding. *arXiv:2605.08467*, 2026.
+   **S. Li**, Z. Zhang, G. Sun, Y. Luo, W. Chen, Y. Wang, M. Hong, C. Ding. *The Fifteenth International Conference on Learning Representations (ICLR 2027)*, accepted.
 
 8. **FPTC: A Fast Parallel Transform-based Codec for Efficient Asymmetric Signal Compression**
-   B. Mechels, R. Billmeyer, A. Chen, **S. Li**, C. Ding. *arXiv:2605.01086*, 2026.
+   B. Mechels, R. Billmeyer, A. Chen, **S. Li**, C. Ding. *Data Compression Conference (DCC 2027)*, accepted.
 
 9. **XuanJia: A Comprehensive Virtualization-Based Code Obfuscator for Binary Protection**
    X. Zou, X. Gong, J. Zhang, **S. Li**, P.-C. Yew. *arXiv:2601.10261*, 2026.

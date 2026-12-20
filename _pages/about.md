@@ -21,7 +21,7 @@ My research focuses on **computer architecture** and **GPU programming**, with e
 - High-efficiency CUDA kernel design
 - CPU-GPU heterogeneous computing
 
-Recently, I have been working on **LLM training/inference optimization on GPUs**, **agentic MLSys**, and **agentic EDA frameworks**.
+Recently, I have been working on **LLM training/inference optimization on GPUs** and **agentic MLSys**.
 
 <span style="color:red;">**I'm looking for motivated undergraduate/graduate interns interested in coding agent design, CUDA programming, and agentic MLSys. If interested, please email me at li004074@umn.edu.**</span>
 
@@ -53,11 +53,11 @@ Recently, I have been working on **LLM training/inference optimization on GPUs**
 
 - [**CUDAHercules: Benchmarking Hardware-Aware Expert-level CUDA Optimization for LLMs**](https://arxiv.org/abs/2605.08467)
   **Shiyang Li**, Zijian Zhang, Guangyan Sun, Yuebo Luo, Winson Chen, Yanzhi Wang, Mingyi Hong, Caiwen Ding.
-  *arXiv preprint arXiv:2605.08467.* May 2026.
+  *Accepted to The Fifteenth International Conference on Learning Representations (ICLR 2027).* 2027.
 
 - [**FPTC: A Fast Parallel Transform-based Codec for Efficient Asymmetric Signal Compression**](https://arxiv.org/abs/2605.01086)
   Ben Mechels, Ryan Billmeyer, Alexander Chen, **Shiyang Li**, Caiwen Ding.
-  *arXiv preprint arXiv:2605.01086.* May 2026.
+  *Accepted to the Data Compression Conference (DCC 2027).* March 2027, Utah, USA.
 
 - [**XuanJia: A Comprehensive Virtualization-Based Code Obfuscator for Binary Protection**](https://arxiv.org/abs/2601.10261)
   Xianyu Zou, Xiaoli Gong, Jin Zhang, **Shiyang Li**, Pen-Chung Yew.
